@@ -1,4 +1,4 @@
-# A69299699-max.github.io[tuition-payment.html](https://github.com/user-attachments/files/22358754/tuition-payment.html)
+[tuition-payment.html](https://github.com/user-attachments/files/22358754/tuition-payment.html)
 <!DOCTYPE html>
 <html lang="en-AU">
 <head>
